@@ -1,0 +1,5 @@
+nombre,idCategoria,precio,stock,sku,descripcion
+Laptop Gaming,1,1200.00,10,TECH-010,Laptop de alto rendimiento
+Silla Ergonómica,3,250.00,20,HOG-010,Silla para oficina
+Camiseta Polo,2,35.00,50,ROPA-010,Camiseta polo de algodón
+Producto Sin Precio,1,,5,TECH-011,Este debe fallar
